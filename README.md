@@ -48,6 +48,9 @@
 > Academic Mentor (In2Science)
 >> Niddrie High School
 
+> Walter and Eliza Hall Institute of Medical Research
+>> Software Engineering Intern
+
 <p>...</p>
 
 
